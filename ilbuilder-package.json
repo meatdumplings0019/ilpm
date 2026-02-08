@@ -1,0 +1,6 @@
+{
+    "name": "ilpm-cli",
+    "main": "run.py",
+    "console": true,
+    "venv": ".venv"
+}
