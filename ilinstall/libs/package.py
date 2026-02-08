@@ -1,6 +1,6 @@
 import subprocess
 
-from ilpm.libs.version import get_package_version
+from ilinstall.libs.version import get_package_version
 
 
 def is_package_installed(venv, pkg):

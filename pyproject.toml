@@ -3,7 +3,7 @@ requires = ["setuptools >= 48.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "ilpm"
+name = "ilinstall"
 version = "0.1.0"
 description = "python package manager"
 authors = [

@@ -1,7 +1,7 @@
 ﻿from typing import Optional
 
-from ilpm.data import IlPMData
-from ilpm.install import IlPM
+from ilinstall.data import IlPMData
+from ilinstall.install import IlPM
 
 
 class TmpData(IlPMData):

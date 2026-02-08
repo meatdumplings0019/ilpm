@@ -1,8 +1,8 @@
-﻿from ilpm.data import IlPMData
+﻿from ilinstall.data import IlPMData
 
 
 class PackageData(IlPMData):
-    FILENAME = "ilpm-package.json"
+    FILENAME = "ilinstall-package.json"
 
     PROPERTY = {
         "venv": {

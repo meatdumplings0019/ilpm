@@ -1,6 +1,6 @@
 ﻿from rushlib.launch import launch
 
-from ilpm_cli import Cli
+from ilinstall_cli import Cli
 
 
 @launch

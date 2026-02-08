@@ -7,10 +7,10 @@ from typing import Optional
 from rushlib.output import print_red
 from rushlib.system import SystemConsole
 
-from ilpm.data import IlPMData
-from ilpm.libs.package import is_package_installed
-from ilpm.libs.pip import pip_command
-from ilpm.libs.version import get_package_version
+from ilinstall.data import IlPMData
+from ilinstall.libs.package import is_package_installed
+from ilinstall.libs.pip import pip_command
+from ilinstall.libs.version import get_package_version
 
 
 class PackageInfo:

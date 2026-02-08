@@ -1,4 +1,4 @@
-from ilpm.libs import venv_path
+from ilinstall.libs import venv_path
 
 
 def pip_command(venv: str = ".venv") -> list[str]:

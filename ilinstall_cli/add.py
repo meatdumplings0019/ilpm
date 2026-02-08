@@ -1,6 +1,6 @@
-﻿from ilpm_cli.init import init_command
-from ilpm_cli.install import install_command
-from ilpm_cli.uninstall import uninstall_command
+﻿from ilinstall_cli.init import init_command
+from ilinstall_cli.install import install_command
+from ilinstall_cli.uninstall import uninstall_command
 
 
 def add(app):

@@ -1,5 +1,5 @@
 {
-    "name": "ilpm-cli",
+    "name": "ilinstall-cli",
     "main": "run.py",
     "console": true,
     "venv": ".venv"

@@ -2,7 +2,7 @@ from pathlib import Path
 
 from rushlib.file import FolderStream
 
-from ilpm_cli.data import PackageData
+from ilinstall_cli.data import PackageData
 
 
 def init_command(args, app):

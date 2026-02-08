@@ -1,8 +1,8 @@
 ﻿from typing import Optional
 
-from ilpm.data import IlPMData
-from ilpm.install import IlPM
-from ilpm_cli.data import PackageData
+from ilinstall.data import IlPMData
+from ilinstall.install import IlPM
+from ilinstall_cli.data import PackageData
 
 
 class PackageManager(IlPM):

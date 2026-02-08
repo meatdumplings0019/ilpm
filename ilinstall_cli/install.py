@@ -1,4 +1,4 @@
-from ilpm_cli.installer import PackageManager
+from ilinstall_cli.installer import PackageManager
 
 
 def install_command(args, app):
